@@ -2,7 +2,7 @@
 
 **Guideline-Teaching** is a comprehensive roadmap and learning repository covering Web Development, Competitive Programming, and Olympiad preparation. Designed for aspiring student developers and beginners, it provides step-by-step guidance from foundational coding concepts to achieving international competitive milestones and building scalable software businesses.
 
-🌐 **Live Site / Repository Page:** [https://github.com/rayaantasnim/For-the-newbie](https://github.io)
+🌐 **Live Site / Repository Page:** [https://github.com/rayaantasnim/For-the-newbie](https://rayaantasnim.github.io/For-the-newbie)
 
 ---
 
@@ -42,4 +42,4 @@ A visual flowchart summarizing Language Types (Natural vs. Programming), Develop
 ## 👨‍💻 Author
 
 * **Rayaan Tasnim** — *Programmer & Founder of IDAI Universe*
-* **Portfolio:** [rayaantasnim.github.io/Rayaan-Tasnim](https://github.io)
+* **Portfolio:** [rayaantasnim.github.io/Rayaan-Tasnim](rayaantasnim.github.io/Rayaan-Tasnim)
