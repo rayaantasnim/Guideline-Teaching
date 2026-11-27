@@ -42,4 +42,4 @@ A visual flowchart summarizing Language Types (Natural vs. Programming), Develop
 ## 👨‍💻 Author
 
 * **Rayaan Tasnim** — *Programmer & Founder of IDAI Universe*
-* **Portfolio:** [rayaantasnim.github.io/Rayaan-Tasnim](rayaantasnim.github.io/Rayaan-Tasnim)
+* **Portfolio:** [rayaantasnim.github.io/Rayaan-Tasnim](https://rayaantasnim.github.io/Rayaan-Tasnim)
